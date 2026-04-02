@@ -73,6 +73,6 @@ In the second phase of the project, this implementation was compared against adv
 This project demonstrates that **Probabilistic Logic Networks** are a powerful tool for medical AI. By manually implementing STV math and inference rules, we created a system that not only handles the "gray areas" of medicine but provides a clear, traceable path for its conclusions. This addresses one of the major hurdles in modern AI: **Explainability.**
 
 ---
-**Author:** 3rd Year CS Student
+**Author:** Shalom Arbsie Gugsa
 **Technical Trainer:** Wendwossen Dufera (iCog Labs)
 **Framework:** Probabilistic Logic Networks (PLN)
